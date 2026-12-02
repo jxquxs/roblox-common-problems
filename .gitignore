@@ -1,0 +1,16 @@
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+*.rbxlx.lock
+sourcemap.json
+Packages/
+DevPackages/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
