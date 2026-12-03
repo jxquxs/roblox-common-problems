@@ -1,5 +1,8 @@
 # roblox-common-problems
 
+![Stars](https://img.shields.io/github/stars/jxquxs/roblox-common-problems?style=social)
+![Issues](https://img.shields.io/github/issues/jxquxs/roblox-common-problems)   
+
 Ten problems that keep coming up on the Roblox DevForum, each with a short write-up of why it happens and a Luau module you can drop into your game. Open the folder for the problem you have, read its README, copy the module.
 
 Every problem folder has the same layout:
