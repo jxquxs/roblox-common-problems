@@ -1,7 +1,14 @@
 # roblox-common-problems
 
-![Stars](https://img.shields.io/github/stars/jxquxs/roblox-common-problems?style=social)
-![Issues](https://img.shields.io/github/issues/jxquxs/roblox-common-problems)   
+<p>
+  <img src="https://img.shields.io/github/stars/jxquxs/roblox-common-problems?style=social" alt="Stars">
+  <img src="https://img.shields.io/github/issues/jxquxs/roblox-common-problems" alt="Issues">
+  <img src="https://img.shields.io/github/issues-closed/jxquxs/roblox-common-problems" alt="Closed Issues">
+</p>
+
+<p>
+  <img src="https://api.star-history.com/svg?repos=jxquxs/roblox-common-problems&type=Date" alt="Star History">
+</p>
 
 Ten problems that keep coming up on the Roblox DevForum, each with a short write-up of why it happens and a Luau module you can drop into your game. Open the folder for the problem you have, read its README, copy the module.
 
