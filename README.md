@@ -22,7 +22,6 @@ Every problem folder has the same layout:
 
 - Roblox Studio.
 - Nothing else. There are no external packages and no build step. If you use Rojo or Wally, the `.luau` files can be mapped like any other source file.
-- `stylua.toml` is included if you format with StyLua.
 
 ## Installation
 
